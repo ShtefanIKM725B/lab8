@@ -1,0 +1,23 @@
+#include <iostream>
+#include <cstdlib>
+#include <ctime>
+using namespace std;
+int main() 
+{
+    const int N = 30;
+    int arr[N];
+    srand(time(0)); 
+    for (int i = 0; i < N; i++)
+    {
+        arr[i] = rand() % 100; // числа від 0 до 99
+    }
+    cout << "Masiv:\n";
+    for (int i = 0; i < N; i++) {
+        cout << arr[i] << " ";
+    }
+    cout << "Odd-number element: \n ";
+    for (int i = 0; i < N; i += 2) 
+    {
+        cout << "a[" << i + 1 << "] = " << arr[i] << endl;
+    }
+}
