@@ -1,0 +1,21 @@
+#include <iostream>
+using namespace std;
+int main() 
+{
+    const int N = 30;
+    int arr[N];
+    srand(time(0)); 
+    for (int i = 0; i < N; i++)
+    {
+        arr[i] = rand() % 100; 
+    }
+    for (int i = 0; i < N; i++) 
+    {
+        cout << arr[i] << " ";
+    }
+    cout << "Odd-number element: ";
+    for (int i = 0; i < N; i += 2) 
+    {
+        cout << "a[" << i + 1 << "] = " << arr[i] << endl;
+    }
+}
